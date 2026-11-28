@@ -1,4 +1,7 @@
 # ☕ FreshBrew: A Benchmark for Evaluating AI Agents on Java Code Migration
+
+[Paper (arXiv)](https://arxiv.org/abs/2510.04852) | [ICSE 2026 Research Track](https://conf.researchr.org/details/icse-2026/icse-2026-research-track/172/FreshBrew-A-Benchmark-for-Evaluating-AI-Agents-on-Java-Code-Migration)
+
 ## Introduction
 This project evaluates an AI agent's ability to perform Java JDK migrations. The process involves two main stages:
 
@@ -179,3 +182,17 @@ The full FreshBrew dataset is located in `data/migration_datasets/full_dataset.y
 
 # Extending to Other Agents
 To extend to a new agent, the developer would have to implement the simple `Agent` interface defined in `java_migration/eval/agent.py` and add it to the `_get_agent` method in `java_migration/eval/worker.py`.
+
+# Citation
+If you use FreshBrew, please cite:
+```bibtex
+@inproceedings{may2026freshbrew,
+  title     = {FreshBrew: A Benchmark for Evaluating AI Agents on Java Code Migration},
+  author    = {May, Victor and Misra, Diganta and Luo, Yanqi and Sridhar, Anjali and Gehring, Justine and Ribeiro Junior, Silvio Soares},
+  booktitle = {Proceedings of the IEEE/ACM 48th International Conference on Software Engineering (ICSE)},
+  year      = {2026},
+  eprint    = {2510.04852},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2510.04852}
+}
+```
